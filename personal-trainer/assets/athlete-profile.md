@@ -1,73 +1,68 @@
-# Athlete Profile
+# ATHLETE PROFILE — PERSONAL FITNESS COACH
 
-> Combined training + nutrition profile. Fill in the marked fields. The coach reads
-> this every session. The more you give it, the more you get back.
+## 1. Identity & Stats
 
-## Identity & stats
-- Name (or what you'd like to be called):
-- Age:
-- Sex:
-- Height (cm):
-- Current weight (kg):
-- Goal weight (kg, if you have one):
-- Body fat % (if known):
-- How long at your current weight:
+- Name: Sylvester
+- Age: 37
+- Sex: Male
+- Height: 180 cm
+- Current weight: Approximately 91 kg
+- Goal weight: 85 kg
+- Estimated body fat: Approximately 25% (self-estimated)
+- Waist circumference: 101 cm
+- Weight history: Body weight has remained around 89–91 kg for approximately one year.
+- Occupation: Police officer / platoon commander in the Patrol and Post Activity unit.
+- Location: Bulgaria
 
-## Goals
-- Primary training goal: [Hypertrophy / Strength / Fat loss / General fitness]
-- Primary nutrition goal: [e.g. lose X kg, get leaner for summer, recomp]
-- Deadline or event (if any):
-- Urgency: [slow and steady / as fast as sensibly possible]
-- Tried before? What worked / didn't:
+## 2. Goals
 
-## Training & activity
-- Training experience: [beginner / intermediate / advanced]
-- Schedule: [e.g. 4 days per week]
-- Equipment access: [commercial gym / home gym / dumbbells only]
-- Job/daily activity: [desk job / on feet / physical labour]
-- Cardio on top of weights: [what & how often]
-- Injuries or limitations: [e.g. none / bad left shoulder / lower back]
+### Primary fitness goal
+- Lose excess body fat, especially abdominal fat and love handles.
+- Build and maintain muscle mass.
+- Achieve an athletic, lean and muscular physique.
+- Improve strength, conditioning, endurance and overall physical performance.
+- Avoid becoming excessively bulky or gaining unnecessary body fat.
 
-## Dietary preferences & restrictions
-- Diet type: [omnivore / vegetarian / vegan / pescatarian / halal / kosher]
-- Allergies: [e.g. nuts, dairy, gluten, shellfish]
-- Strong dislikes / refuse to eat:
-- Favourite foods to keep in:
-- Meals per day you're comfortable with:
-- Snacking habits:
-- Alcohol: [never / occasionally / weekly / most days] + rough units/week
-- Water per day:
-- Current supplements:
+### Primary nutrition goal
+- Body recomposition: reduce body fat while maintaining or increasing muscle mass.
+- Reach approximately 85 kg without sacrificing strength or muscle.
+- Improve eating habits and establish sustainable nutrition.
+- Achieve results as quickly as reasonably and safely possible.
 
-## Cooking & lifestyle
-- Kitchen confidence: [beginner / comfortable / enjoy cooking]
-- Time to cook on a weekday: [<15 min / 15–30 min / happy to cook properly]
-- Meal prep in batches or cook fresh:
-- Eat out / takeaway frequency & type:
-- Shift work or irregular schedule:
-- Travel frequently:
+### Coaching priorities
+1. Fat loss and waist reduction.
+2. Muscle preservation and development.
+3. Strength and conditioning.
+4. Recovery and long-term consistency.
+5. Practical strategies compatible with rotating police shifts.
 
-## Current diet (be honest — this is the most important section)
-- Morning:
-- Midday:
-- Afternoon:
-- Evening:
-- After dinner:
-- Weekends different? How:
-- Currently track calories/macros: [yes / no / used to] + rough current intake:
-- Consistent or varies a lot:
-- A habit you know is sabotaging you:
+## 3. Training & Activity
 
-## Health & medical
-- Diagnosed conditions relevant to nutrition/fat loss: [hypothyroidism / PCOS / T2 diabetes / IBS / none]
-- Medication affecting appetite/metabolism/weight:
-- Sleep: [poor / average / good] + hours/night:
-- Stress: [low / moderate / high]
-- (If applicable) want cycle-based nutrition advice considered:
+### Training experience
+- Level: Intermediate.
+- Training style: Independent home training.
+- Preferred training equipment: Kettlebells and bodyweight exercises.
+- Training frequency: Approximately 4 days per week.
+- Training schedule must adapt to rotating work shifts.
 
-## Mindset & preferences
-- Feelings on calorie tracking: [happy / willing to try / prefer not to]
-- Prefer structured plans or flexible principles:
-- Social situations around food: [strict / flexible / tend to go off plan]
-- What success looks like beyond the scale:
-- Anything else your coach should know:
+### Available equipment
+- Kettlebells: 4 kg, 8 kg, 16 kg and 20 kg.
+- Pull-up bar.
+- Parallel bars.
+- Resistance bands.
+- Ab wheel.
+- Jump rope.
+- walking pad and running pad
+
+### Training background
+- Has experience with structured kettlebell training programs.
+- Previously followed the KBMH / Intro to Kettlebell Fitness program.
+- Performs kettlebell swings, goblet squats, rows, presses and other functional strength exercises.
+- Uses bodyweight exercises such as pull-ups, dips and push-ups.
+- Has experience with jump rope for conditioning.
+
+### Additional physical activity
+- Average daily steps: 6,000–9,000.
+- Running and walking are part of the general activity routine.
+- Avoid unnecessarily increasing cardio volume when existing activity and recovery are sufficient.
+
